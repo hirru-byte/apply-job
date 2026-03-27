@@ -5,11 +5,11 @@ import { LeftPromoCard } from '@/components/landing/left-promo-card';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-primary px-24">
+    <div className=" bg-white px-8 lg:px-24 ">
       <div className="flex min-h-screen w-full max-w-360 mx-auto flex-col lg:flex-row">
         {/* Sidebar */}
         <FadeIn>
-          <aside className="flex justify-between gap-24 w-full h-full flex-col border-b border-slate-200/50 lg:w-[280px] lg:border-b-0 lg:border-l mr-24 py-24">
+          <aside className=" justify-between gap-24 w-full h-full flex-col border-b border-slate-200/50 hidden lg:flex lg:w-[280px] lg:border-b-0 lg:border-l mr-24 py-24">
             <div className="flex flex-col">
               <div className="flex items-center gap-3">
                 <div className="h-6 w-2 bg-black" />
@@ -45,7 +45,7 @@ export default function HomePage() {
         </FadeIn>
 
         {/* Main content */}
-        <div className="flex justify-start gap-24 flex-col flex-1 bg-white border-l border-slate-200/50 py-24">
+        <div className="flex justify-start gap-8 lg:gap-24 flex-col flex-1 bg-white max-md:border-none border-l border-slate-200/50 py-12 lg:py-24">
           <header className="flex justify-end">
             <nav className="flex flex-wrap items-center gap-x-8 gap-y-3 text-sm font-medium">
               <Link href="/for-talent" className="text-black/70 hover:text-black">
@@ -67,10 +67,10 @@ export default function HomePage() {
           </header>
 
           <main>
-            <div className="max-w-7xl mx-auto flex flex-col gap-24">
+            <div className="max-w-7xl mx-auto flex flex-col gap-12 lg:gap-24">
               <FadeIn delay={0.05}>
                 <h1
-                  className="text-7xl font-black leading-[0.95] tracking-wide text-black pl-2"
+                  className="text-4xl lg:text-6xl xl:text-7xl font-black leading-[0.95] tracking-wide text-black pl-2"
                 >
                   Get Connected To
                   <br />
